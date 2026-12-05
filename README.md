@@ -1,4 +1,4 @@
-This project is open-source and free to use under the MIT License.
+
 <!--
 ================================================================================
   COPYRIGHT (c) 2021-2026 EARL WILLAN PAJO (@EARL146) — ALL RIGHTS RESERVED
