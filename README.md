@@ -55,48 +55,79 @@
 <!-- ==================== TECHNICAL SKILLS WITH LOGO BOXES & TERMINAL ==================== -->
 <div align="center">
 
-## Technical Skills
+## Tech Stack
 
-<p align="center">
-  <b>ENGINEERING STACK // FRONTEND // BACKEND // DATABASE // TERMINAL &amp; TOOLS</b>
-</p>
-
-<table align="center" width="100%" border="0" style="border: none; background: transparent;">
-  <tr style="border: none; background: transparent;">
-    <!-- Frontend Box -->
-    <td width="50%" align="center" valign="middle" style="border: 1px solid #00F5FF; border-radius: 12px; padding: 22px; background: #0d1117; box-shadow: 0 4px 15px rgba(0,245,255,0.08);">
-      <h3>🌐 Frontend</h3>
-      <br/>
-      <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" height="50" alt="Frontend Stack"/>
-    </td>
-    <!-- Backend Box -->
-    <td width="50%" align="center" valign="middle" style="border: 1px solid #00F5FF; border-radius: 12px; padding: 22px; background: #0d1117; box-shadow: 0 4px 15px rgba(0,245,255,0.08);">
-      <h3>⚙️ Backend</h3>
-      <br/>
-      <img src="https://skillicons.dev/icons?i=java,nodejs,php,express,laravel&theme=dark" height="50" alt="Backend Stack"/>
-    </td>
+<table>
+  <tr>
+    <th align="center">Backend</th>
+    <th align="center">Frontend</th>
+    <th align="center">Database</th>
+    <th align="center">Other Tools</th>
+    <th align="center">Terminal</th>
+    <th align="center">Languages</th>
   </tr>
-  <tr style="border: none; background: transparent;">
-    <!-- Database Box -->
-    <td width="50%" align="center" valign="middle" style="border: 1px solid #10B981; border-radius: 12px; padding: 22px; background: #0d1117; box-shadow: 0 4px 15px rgba(16,185,129,0.08);">
-      <h3>🗄️ Database</h3>
-      <br/>
-      <img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="50" alt="MySQL" style="vertical-align: middle;"/>
-      &nbsp;&nbsp;&nbsp;
-      <img src="https://www.vectorlogo.zone/logos/phpmyadmin/phpmyadmin-icon.svg" height="50" alt="phpMyAdmin" style="vertical-align: middle;"/>
-    </td>
-    <!-- Terminal & Tools Box -->
-    <td width="50%" align="center" valign="middle" style="border: 1px solid #10B981; border-radius: 12px; padding: 22px; background: #0d1117; box-shadow: 0 4px 15px rgba(16,185,129,0.08);">
-      <h3>💻 Terminal &amp; Tools</h3>
-      <br/>
-      <img src="https://skillicons.dev/icons?i=bash,powershell,linux,ubuntu,kali,git,github,vscode,arduino&theme=dark" height="50" alt="Terminal &amp; Tools Stack"/>
-    </td>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="nodejs"/></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="html"/></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="mysql"/></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="git"/></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=bash" width="48" height="48" alt="bash"/></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="java"/></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=express" width="48" height="48" alt="express"/></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="css"/></td>
+    <td align="center"><img src="https://www.vectorlogo.zone/logos/phpmyadmin/phpmyadmin-icon.svg" width="48" height="48" alt="phpMyAdmin"/></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="github"/></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=powershell" width="48" height="48" alt="powershell"/></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=php" width="48" height="48" alt="php"/></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=laravel" width="48" height="48" alt="laravel"/></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="js"/></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=cloudflare" width="48" height="48" alt="cloudflare"/></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="vscode"/></td>
+    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-png@latest/light/hermesagent.png" width="48" height="48" alt="Hermes"/></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="js"/></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/composer/composer-original.svg" width="48" height="48" alt="Composer"/></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=arduino" width="48" height="48" alt="arduino"/></td>
+    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-png@latest/light/antigravity-color.png" width="48" height="48" alt="Antigravity"/></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="linux"/></td>
+    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-png@latest/light/codex-color.png" width="48" height="48" alt="Codex"/></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=ubuntu" width="48" height="48" alt="ubuntu"/></td>
+    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-png@latest/light/claude-color.png" width="48" height="48" alt="Claude"/></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=kali" width="48" height="48" alt="kali"/></td>
+    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-png@latest/light/zai.png" width="48" height="48" alt="Z.ai"/></td>
+    <td align="center"></td>
   </tr>
 </table>
 
 </div>
 
 <br/>
+
 
 <!-- Glowing Neon Separator -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1F6FEB,50:10B981,100:00F5FF&height=3&section=header&width=100%"/>
