@@ -55,7 +55,8 @@
 <!-- ==================== TECHNICAL SKILLS WITH LOGO BOXES & TERMINAL ==================== -->
 <div align="center">
 
-## Tech Stack
+
+## Tech Stack 
 
 <table>
   <tr>
@@ -122,12 +123,27 @@
     <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-png@latest/light/zai.png" width="48" height="48" alt="Z.ai"/></td>
     <td align="center"></td>
   </tr>
+  <tr>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-png@latest/light/githubcopilot.png" width="48" height="48" alt="GitHub Copilot"/></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-png@latest/light/geminicli.png" width="48" height="48" alt="Gemini CLI"/></td>
+    <td align="center"></td>
+  </tr>
 </table>
 
 </div>
 
 <br/>
-
 
 <!-- Glowing Neon Separator -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1F6FEB,50:10B981,100:00F5FF&height=3&section=header&width=100%"/>
