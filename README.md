@@ -56,7 +56,8 @@
 <div align="center">
 
 
-## Tech Stack 
+
+## Tech Stack
 
 <table>
   <tr>
@@ -127,7 +128,7 @@
     <td align="center"></td>
     <td align="center"></td>
     <td align="center"></td>
-    <td align="center"></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="docker"/></td>
     <td align="center"><img src="https://unpkg.com/@lobehub/icons-static-png@latest/light/githubcopilot.png" width="48" height="48" alt="GitHub Copilot"/></td>
     <td align="center"></td>
   </tr>
@@ -144,7 +145,6 @@
 </div>
 
 <br/>
-
 <!-- Glowing Neon Separator -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1F6FEB,50:10B981,100:00F5FF&height=3&section=header&width=100%"/>
 
