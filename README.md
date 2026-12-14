@@ -262,7 +262,7 @@
 
 <br/>
 
-<!-- ==================== CODE ACTIVITY MATRIX ==================== -->
+
 <div align="center">
 
 ## Neural Code Activity &amp; Matrix
